@@ -64,4 +64,5 @@ userSchema.methods.clearResetToken = function () {
   this.resetPasswordExpires = undefined;
 };
 
-module.exports = mongoose.model("User", userSchema);
+// Own collection name, so this app can share a database with other projects without clashing
+module.exports = mongoose.model("User", userSchema, "password_reset_users");
