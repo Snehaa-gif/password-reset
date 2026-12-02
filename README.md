@@ -2,7 +2,7 @@
 
 A complete "forgot password" flow with email verification, built with **React + Bootstrap** (front end), **Node.js + Express** (back end) and **MongoDB** (Mongoose).
 
-- **Live app:** _see the repository description_ (the free server sleeps when idle, so the first load can take up to a minute)
+- **Live app:** https://password-reset-v3kh.onrender.com (the free server sleeps when idle, so the first load can take up to a minute)
 
 ## How the flow works
 
