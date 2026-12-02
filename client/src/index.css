@@ -1,0 +1,56 @@
+/* Global look: Poppins font, soft gradient background, Bootstrap colours tuned to indigo */
+:root {
+  --bs-primary: #4f46e5;
+  --bs-primary-rgb: 79, 70, 229;
+  --bs-link-color: #4f46e5;
+  --bs-link-hover-color: #4338ca;
+  --bs-body-font-family: "Poppins", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #eef2ff 0%, #f5f3ff 45%, #e0f2fe 100%);
+}
+
+.btn-primary {
+  --bs-btn-bg: #4f46e5;
+  --bs-btn-border-color: #4f46e5;
+  --bs-btn-hover-bg: #4338ca;
+  --bs-btn-hover-border-color: #4338ca;
+  --bs-btn-active-bg: #3730a3;
+  --bs-btn-active-border-color: #3730a3;
+  --bs-btn-disabled-bg: #818cf8;
+  --bs-btn-disabled-border-color: #818cf8;
+}
+
+.form-control:focus {
+  border-color: #a5b4fc;
+  box-shadow: 0 0 0 0.25rem rgba(79, 70, 229, 0.2);
+}
+
+.auth-card {
+  max-width: 440px;
+  border: 0;
+  border-radius: 1.25rem;
+  box-shadow: 0 20px 45px -20px rgba(49, 46, 129, 0.35);
+}
+
+.auth-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 1rem;
+  display: grid;
+  place-items: center;
+  font-size: 1.75rem;
+  color: #fff;
+  background: linear-gradient(135deg, #4f46e5, #7c3aed);
+}
+
+.input-group .btn-toggle {
+  border-color: var(--bs-border-color);
+  color: #6b7280;
+}
+
+.strength-bar {
+  height: 6px;
+}
