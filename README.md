@@ -113,4 +113,4 @@ One web service hosts both the API and the React app:
 
 - **Build command:** `npm install && npm run build`
 - **Start command:** `npm start`
-- **Environment variables:** `MONGODB_URI`, `APP_URL` (the Render address), `NODE_ENV=production`, and the email settings above.
+- **Environment variables:** `MONGODB_URI`, `NODE_ENV=production`, and the email settings above. `APP_URL` is optional on Render: it defaults to the service address Render provides (`RENDER_EXTERNAL_URL`).
